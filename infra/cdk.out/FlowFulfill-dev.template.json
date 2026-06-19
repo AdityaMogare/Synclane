@@ -1,0 +1,189 @@
+{
+ "Description": "FlowFulfill — event-driven order fulfillment (Phase 1: DynamoDB)",
+ "Resources": {
+  "OrdersTable315BB997": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "orderId",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "orderId",
+      "KeyType": "HASH"
+     }
+    ],
+    "PointInTimeRecoverySpecification": {
+     "PointInTimeRecoveryEnabled": false
+    },
+    "StreamSpecification": {
+     "StreamViewType": "NEW_AND_OLD_IMAGES"
+    },
+    "TableName": "FlowFulfill-dev-Orders",
+    "Tags": [
+     {
+      "Key": "Project",
+      "Value": "FlowFulfill"
+     },
+     {
+      "Key": "Stage",
+      "Value": "dev"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "FlowFulfill-dev/OrdersTable/Resource"
+   }
+  },
+  "AutomationLogTable663C0DE8": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "orderId",
+      "AttributeType": "S"
+     },
+     {
+      "AttributeName": "timestamp",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "orderId",
+      "KeyType": "HASH"
+     },
+     {
+      "AttributeName": "timestamp",
+      "KeyType": "RANGE"
+     }
+    ],
+    "PointInTimeRecoverySpecification": {
+     "PointInTimeRecoveryEnabled": false
+    },
+    "TableName": "FlowFulfill-dev-AutomationLog",
+    "Tags": [
+     {
+      "Key": "Project",
+      "Value": "FlowFulfill"
+     },
+     {
+      "Key": "Stage",
+      "Value": "dev"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "FlowFulfill-dev/AutomationLogTable/Resource"
+   }
+  },
+  "CDKMetadata": {
+   "Type": "AWS::CDK::Metadata",
+   "Properties": {
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/7WSQUvEMBCFf4s5Lm1dqnjorbhBFt1ubSuyLBLSdCrZTZOSpJWy9L+b1IMXT4qnCe8NvO8xiaP4bh2tr+iHCVlzDgWvo0tpKTsHTiLNJGmnGqdVtBZwvCDrZ0Y7QAlaoQD1VFtuuZKPMKHkguS3ZafeP0s0B6jmQnD5vlONl/L0QHJckAI/v+CycrvGaqCdszL8StJsQ/ZPG7LdpQ+49CGKS7uVFe+gAKZG0FPZA+MtZ9Rn++AfdrD0sA1KWioMOAoNnRqpyJXgzNGiBlyumhzgr4sZpe3fqv97ubfgvpXL/eagAKMGzeC4YK7Q4u0H2w92DqRDjE7meoxvoxv3KU6G81AP0rrYqPian//MY84xAgAA"
+   },
+   "Metadata": {
+    "aws:cdk:path": "FlowFulfill-dev/CDKMetadata/Default"
+   }
+  }
+ },
+ "Outputs": {
+  "OrdersTableName": {
+   "Description": "DynamoDB Orders table name",
+   "Value": {
+    "Ref": "OrdersTable315BB997"
+   },
+   "Export": {
+    "Name": "FlowFulfill-dev-OrdersTableName"
+   }
+  },
+  "OrdersTableArn": {
+   "Description": "DynamoDB Orders table ARN",
+   "Value": {
+    "Fn::GetAtt": [
+     "OrdersTable315BB997",
+     "Arn"
+    ]
+   },
+   "Export": {
+    "Name": "FlowFulfill-dev-OrdersTableArn"
+   }
+  },
+  "OrdersTableStreamArn": {
+   "Description": "DynamoDB Stream ARN on Orders — Lambda event source in Phase 2",
+   "Value": {
+    "Fn::GetAtt": [
+     "OrdersTable315BB997",
+     "StreamArn"
+    ]
+   },
+   "Export": {
+    "Name": "FlowFulfill-dev-OrdersTableStreamArn"
+   }
+  },
+  "AutomationLogTableName": {
+   "Description": "DynamoDB AutomationLog table name",
+   "Value": {
+    "Ref": "AutomationLogTable663C0DE8"
+   },
+   "Export": {
+    "Name": "FlowFulfill-dev-AutomationLogTableName"
+   }
+  },
+  "AutomationLogTableArn": {
+   "Description": "DynamoDB AutomationLog table ARN",
+   "Value": {
+    "Fn::GetAtt": [
+     "AutomationLogTable663C0DE8",
+     "Arn"
+    ]
+   },
+   "Export": {
+    "Name": "FlowFulfill-dev-AutomationLogTableArn"
+   }
+  }
+ },
+ "Parameters": {
+  "BootstrapVersion": {
+   "Type": "AWS::SSM::Parameter::Value<String>",
+   "Default": "/cdk-bootstrap/hnb659fds/version",
+   "Description": "Version of the CDK Bootstrap resources in this environment, automatically retrieved from SSM Parameter Store. [cdk:skip]"
+  }
+ },
+ "Rules": {
+  "CheckBootstrapVersion": {
+   "Assertions": [
+    {
+     "Assert": {
+      "Fn::Not": [
+       {
+        "Fn::Contains": [
+         [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+         ],
+         {
+          "Ref": "BootstrapVersion"
+         }
+        ]
+       }
+      ]
+     },
+     "AssertDescription": "CDK bootstrap stack version 6 required. Please run 'cdk bootstrap' with a recent version of the CDK CLI."
+    }
+   ]
+  }
+ }
+}

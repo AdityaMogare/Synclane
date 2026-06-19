@@ -1,0 +1,21 @@
+{
+  "version": "54.0.0",
+  "files": {
+    "3c52b4b6f1fb40cbde8ab696dbd5aff2258648baabafae34a1b26e55d5a4db6b": {
+      "displayName": "FlowFulfill-dev Template",
+      "source": {
+        "path": "FlowFulfill-dev.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-us-east-1-8175980a": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-us-east-1",
+          "objectKey": "3c52b4b6f1fb40cbde8ab696dbd5aff2258648baabafae34a1b26e55d5a4db6b.json",
+          "region": "us-east-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-us-east-1"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}

@@ -1,0 +1,213 @@
+{
+  "/FlowFulfill-dev": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/OrdersTable": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "tableName": "*",
+        "partitionKey": {
+          "name": "*",
+          "type": "S"
+        },
+        "billingMode": "PAY_PER_REQUEST",
+        "stream": "NEW_AND_OLD_IMAGES",
+        "pointInTimeRecoverySpecification": {
+          "pointInTimeRecoveryEnabled": false
+        },
+        "removalPolicy": "destroy"
+      }
+    },
+    {
+      "type": "aws:cdk:hasPhysicalName",
+      "data": {
+        "Ref": "OrdersTable315BB997"
+      }
+    }
+  ],
+  "/FlowFulfill-dev/AutomationLogTable": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "tableName": "*",
+        "partitionKey": {
+          "name": "*",
+          "type": "S"
+        },
+        "sortKey": {
+          "name": "*",
+          "type": "S"
+        },
+        "billingMode": "PAY_PER_REQUEST",
+        "pointInTimeRecoverySpecification": {
+          "pointInTimeRecoveryEnabled": false
+        },
+        "removalPolicy": "destroy"
+      }
+    },
+    {
+      "type": "aws:cdk:hasPhysicalName",
+      "data": {
+        "Ref": "AutomationLogTable663C0DE8"
+      }
+    }
+  ],
+  "/FlowFulfill-dev/OrdersTableName": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "OrdersTableName"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:70:5)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/OrdersTableArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "OrdersTableArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:76:5)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/OrdersTableStreamArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "OrdersTableStreamArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:82:5)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/AutomationLogTableName": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AutomationLogTableName"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:89:5)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/AutomationLogTableArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AutomationLogTableArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:95:5)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/OrdersTable/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "OrdersTable315BB997"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Table2 in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:34:24)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/OrdersTable/ScalingRole": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    }
+  ],
+  "/FlowFulfill-dev/AutomationLogTable/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AutomationLogTable663C0DE8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Table2 in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:53:31)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/AutomationLogTable/ScalingRole": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    }
+  ],
+  "/FlowFulfill-dev/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ]
+}
