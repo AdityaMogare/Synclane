@@ -59,6 +59,143 @@
       }
     }
   ],
+  "/FlowFulfill-dev/ActionHandler": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "runtime": "*",
+        "timeout": "*",
+        "memorySize": "*",
+        "bundling": {
+          "minify": true,
+          "sourceMap": true,
+          "target": "*"
+        },
+        "functionName": "*",
+        "entry": "*",
+        "handler": "*",
+        "description": "*",
+        "environment": "*",
+        "code": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {}
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "runtime": "*",
+        "timeout": "*",
+        "memorySize": "*",
+        "bundling": {
+          "minify": true,
+          "sourceMap": true,
+          "target": "*"
+        },
+        "functionName": "*",
+        "entry": "*",
+        "handler": "*",
+        "description": "*",
+        "environment": "*"
+      }
+    }
+  ],
+  "/FlowFulfill-dev/OrderAutomationStateMachine": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "stateMachineName": "*",
+        "definitionBody": "*",
+        "timeout": "*",
+        "tracingEnabled": true
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToRolePolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToRolePolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToRolePolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToRolePolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToRolePolicy": [
+          {}
+        ]
+      }
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "runtime": "*",
+        "timeout": "*",
+        "memorySize": "*",
+        "bundling": {
+          "minify": true,
+          "sourceMap": true,
+          "target": "*"
+        },
+        "functionName": "*",
+        "entry": "*",
+        "handler": "*",
+        "description": "*",
+        "environment": "*",
+        "code": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {}
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "runtime": "*",
+        "timeout": "*",
+        "memorySize": "*",
+        "bundling": {
+          "minify": true,
+          "sourceMap": true,
+          "target": "*"
+        },
+        "functionName": "*",
+        "entry": "*",
+        "handler": "*",
+        "description": "*",
+        "environment": "*"
+      }
+    }
+  ],
   "/FlowFulfill-dev/OrdersTableName": [
     {
       "type": "aws:cdk:logicalId",
@@ -67,7 +204,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:70:5)",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:174:5)",
         "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -81,7 +218,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:76:5)",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:180:5)",
         "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -95,7 +232,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:82:5)",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:186:5)",
         "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -109,7 +246,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:89:5)",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:192:5)",
         "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -123,7 +260,35 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:95:5)",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:198:5)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/StateMachineArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StateMachineArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:204:5)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandlerArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StreamHandlerArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:210:5)",
         "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -164,7 +329,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Table2 in aws-cdk-lib...",
-        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:34:24)",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:44:24)",
         "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -185,7 +350,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Table2 in aws-cdk-lib...",
-        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:53:31)",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:58:31)",
         "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -195,6 +360,254 @@
     {
       "type": "aws:cdk:analytics:construct",
       "data": "*"
+    }
+  ],
+  "/FlowFulfill-dev/ActionHandler/ServiceRole": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "assumedBy": {
+          "principalAccount": "*",
+          "assumeRoleAction": "*"
+        },
+        "managedPolicies": [
+          {
+            "managedPolicyArn": "*"
+          }
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachInlinePolicy": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachInlinePolicy": [
+          "*"
+        ]
+      }
+    }
+  ],
+  "/FlowFulfill-dev/ActionHandler/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ActionHandlerD0E80DBE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:86:26)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/ActionHandler/LogGroup": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "logGroupName": "*"
+      }
+    }
+  ],
+  "/FlowFulfill-dev/OrderAutomationStateMachine/Role": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "assumedBy": {
+          "principalAccount": "*",
+          "assumeRoleAction": "*"
+        }
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachInlinePolicy": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachInlinePolicy": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    }
+  ],
+  "/FlowFulfill-dev/OrderAutomationStateMachine/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "OrderAutomationStateMachine90A65540"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new StateMachine2 in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:140:25)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/ServiceRole": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "assumedBy": {
+          "principalAccount": "*",
+          "assumeRoleAction": "*"
+        },
+        "managedPolicies": [
+          {
+            "managedPolicyArn": "*"
+          }
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachInlinePolicy": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachInlinePolicy": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StreamHandler3D7B4A67"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:147:26)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/LogGroup": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "logGroupName": "*"
+      }
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/DynamoDBEventSource:FlowFulfilldevOrdersTable4CB8FA8A": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "target": "*",
+        "eventSourceArn": "*",
+        "metricsConfig": "*",
+        "supportS3OnFailureDestination": true,
+        "batchSize": "*",
+        "bisectBatchOnError": true,
+        "startingPosition": "LATEST",
+        "reportBatchItemFailures": "*",
+        "maxBatchingWindow": "*",
+        "maxRecordAge": "*",
+        "retryAttempts": "*",
+        "parallelizationFactor": "*",
+        "onFailure": "*",
+        "tumblingWindow": "*",
+        "enabled": "*",
+        "filters": "*",
+        "filterEncryption": "*"
+      }
     }
   ],
   "/FlowFulfill-dev/CDKMetadata/Default": [
@@ -207,6 +620,286 @@
       "data": [
         "...aws-cdk-lib, node internals...",
         "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/ActionHandler/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ActionHandlerServiceRoleC342838F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:86:26)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/ActionHandler/ServiceRole/DefaultPolicy": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachToRole": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachToRole": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    }
+  ],
+  "/FlowFulfill-dev/ActionHandler/Code/AssetBucket": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    }
+  ],
+  "/FlowFulfill-dev/ActionHandler/LogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ActionHandlerLogGroup634B298B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:86:26)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/OrderAutomationStateMachine/Role/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "OrderAutomationStateMachineRoleC4AB1054"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new StateMachine2 in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:140:25)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/OrderAutomationStateMachine/Role/DefaultPolicy": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachToRole": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachToRole": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StreamHandlerServiceRole031DF110"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:147:26)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/ServiceRole/DefaultPolicy": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachToRole": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachToRole": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/Code/AssetBucket": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/LogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StreamHandlerLogGroupA100FABB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:147:26)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/DynamoDBEventSource:FlowFulfilldevOrdersTable4CB8FA8A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StreamHandlerDynamoDBEventSourceFlowFulfilldevOrdersTable4CB8FA8AA80039AF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...NodejsFunction.addEventSource in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:160:24)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/ActionHandler/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ActionHandlerServiceRoleDefaultPolicy38D38232"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/OrderAutomationStateMachine/Role/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "OrderAutomationStateMachineRoleDefaultPolicyCFA2CE42"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new StateMachine2 in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:140:25)"
+      ]
+    }
+  ],
+  "/FlowFulfill-dev/StreamHandler/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StreamHandlerServiceRoleDefaultPolicy6B1647ED"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.grantStartExecution in aws-cdk-lib...",
+        "new FlowFulfillStack (/Users/adityamogare/Synclane/infra/lib/flowfulfill-stack.ts:158:23)",
+        "<anonymous> (/Users/adityamogare/Synclane/infra/bin/infra.ts:9:1)"
       ]
     }
   ]

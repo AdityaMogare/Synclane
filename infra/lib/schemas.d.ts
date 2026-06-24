@@ -1,5 +1,5 @@
 /**
- * FlowFulfill DynamoDB item shapes.
+ * Synclane DynamoDB item shapes.
  *
  * DynamoDB is schemaless at the table level; these types document the
  * attributes we write from the API and automation pipeline.

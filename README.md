@@ -1,4 +1,4 @@
-# FlowFulfill (Synclane)
+# Synclane
 
 B2B SaaS for event-driven order fulfillment automation — built for **H0: Hack the Zero Stack** (Vercel v0 + AWS Databases).
 
@@ -11,7 +11,7 @@ When an order's status changes, DynamoDB Streams trigger a Lambda → Step Funct
 ├── infra/               # AWS CDK — DynamoDB, Lambda, Step Functions (Phase 1–2)
 │   ├── bin/infra.ts     # CDK app entry
 │   └── lib/
-│       ├── flowfulfill-stack.ts
+│       ├── synclane-stack.ts
 │       └── schemas.ts   # DynamoDB item type definitions
 └── package.json         # Next.js app
 ```
@@ -40,6 +40,6 @@ cd infra && npm install && npx cdk deploy
 | Phase | Scope | Status |
 |-------|-------|--------|
 | 1 | Next.js scaffold + DynamoDB tables + Streams | ✅ |
-| 2 | Stream Lambda + Step Functions action chain | Pending |
+| 2 | Stream Lambda + Step Functions action chain | ✅ |
 | 3 | API routes + dashboard UI | Pending |
 | 4 | Seed data, polish, architecture diagram | Pending |
